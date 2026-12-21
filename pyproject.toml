@@ -13,7 +13,7 @@ authors = [
     {name = "Yaochen Han"},
     {name = "Jinming Mu", email = "mujinming@mail.ustc.edu.cn"},
     {name = "Lixin He", email = "helx@ustc.edu.cn"},
-    {name = "Qiuying Du"},
+    {name = "Qiuying Du", email = "20220010@imnu.edu.cn"},
     {name = "Jicheng Feng", email = "fengjch@shanghaitech.edu.cn"},
 ]
 keywords = [
