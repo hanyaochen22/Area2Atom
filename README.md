@@ -1,5 +1,9 @@
 # Area2Atom
 
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25469348.svg)](https://doi.org/10.5281/zenodo.25469348)
+[![Data & Checkpoints DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25468979.svg)](https://doi.org/10.5281/zenodo.25468979)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Atomic structures from a formula and an area.**
 
 Area2Atom is an $E(3)$-equivariant flow-matching framework that generates three-dimensional atomic structures directly from a chemical formula and a single global collision cross-section (collision area), without requiring a predefined bond map. Given randomly placed atoms, a 4.03-million-parameter equivariant network updates atomic positions over 40 steps (~0.04 s per candidate, or 1.2 s for 32 candidates on one NVIDIA RTX 3080 Ti GPU). Using the same architecture, we train separate models for inorganic clusters (3–19 atoms across 48 elements) and organic molecules (10–22 atoms from QM9).
