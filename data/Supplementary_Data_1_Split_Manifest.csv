@@ -1,0 +1,724 @@
+Domain,Split,Canonical_Formula,Num_Atoms,Num_Structures,CCA_Min_A2,CCA_Median_A2,CCA_Max_A2,Elements
+Inorganic Cluster,Train,Ag2Au2,4,3,88.4,92.0,98.88,"Ag,Au"
+Inorganic Cluster,Train,Ag2Au3,5,1,105.63,105.63,105.63,"Ag,Au"
+Inorganic Cluster,Train,Ag2Au4,6,7,93.29,97.55,103.82,"Ag,Au"
+Inorganic Cluster,Train,Ag2Au5,7,4,101.71,103.99,108.7,"Ag,Au"
+Inorganic Cluster,Train,Ag2Au5O,8,4,103.72,104.29,106.82,"Ag,Au,O"
+Inorganic Cluster,Train,Ag2Au6,8,5,102.08,104.26,106.75,"Ag,Au"
+Inorganic Cluster,Train,Ag2Au7,9,7,106.3,106.7,112.78,"Ag,Au"
+Inorganic Cluster,Train,Ag2Au7O,10,9,108.66,109.12,112.56,"Ag,Au,O"
+Inorganic Cluster,Train,Ag2AuO,4,3,90.18,92.44,92.44,"Ag,Au,O"
+Inorganic Cluster,Train,Ag3,3,2,88.52,88.52,88.52,Ag
+Inorganic Cluster,Train,Ag3Au,4,4,92.23,97.02,102.77,"Ag,Au"
+Inorganic Cluster,Train,Ag3Au2,5,2,91.1,99.2,107.31,"Ag,Au"
+Inorganic Cluster,Train,Ag3Au3,6,4,94.94,97.49,103.59,"Ag,Au"
+Inorganic Cluster,Train,Ag3Au4,7,1,101.89,101.89,101.89,"Ag,Au"
+Inorganic Cluster,Train,Ag3Au4O,8,6,103.22,111.78,112.21,"Ag,Au,O"
+Inorganic Cluster,Train,Ag3Au4O2,9,9,116.06,124.91,127.23,"Ag,Au,O"
+Inorganic Cluster,Train,Ag3Au5,8,7,101.98,103.15,104.43,"Ag,Au"
+Inorganic Cluster,Train,Ag3Au6,9,3,106.49,106.63,112.57,"Ag,Au"
+Inorganic Cluster,Train,Ag3Au6O,10,14,108.53,109.39,111.22,"Ag,Au,O"
+Inorganic Cluster,Train,Ag4Au,5,2,110.26,110.27,110.28,"Ag,Au"
+Inorganic Cluster,Train,Ag4Au2,6,3,95.01,103.43,103.48,"Ag,Au"
+Inorganic Cluster,Train,Ag4Au4,8,8,102.08,102.32,104.48,"Ag,Au"
+Inorganic Cluster,Train,Ag4Au5,9,9,105.56,107.22,107.47,"Ag,Au"
+Inorganic Cluster,Train,Ag5Au,6,2,103.48,103.48,103.48,"Ag,Au"
+Inorganic Cluster,Train,Ag5Au2,7,2,106.12,106.79,107.45,"Ag,Au"
+Inorganic Cluster,Train,Ag5Au3,8,5,102.2,105.75,106.61,"Ag,Au"
+Inorganic Cluster,Train,Ag5Au4,9,1,107.08,107.08,107.08,"Ag,Au"
+Inorganic Cluster,Train,Ag6Au,7,3,105.29,105.94,107.51,"Ag,Au"
+Inorganic Cluster,Train,Ag6Au2,8,8,102.17,102.97,105.66,"Ag,Au"
+Inorganic Cluster,Train,Ag6Au3,9,1,107.38,107.38,107.38,"Ag,Au"
+Inorganic Cluster,Train,Ag7,7,3,98.64,98.66,98.77,Ag
+Inorganic Cluster,Train,Ag7Au,8,3,102.17,102.88,103.21,"Ag,Au"
+Inorganic Cluster,Train,Ag7Au2,9,1,107.2,107.2,107.2,"Ag,Au"
+Inorganic Cluster,Train,Ag8,8,4,102.59,102.68,102.78,Ag
+Inorganic Cluster,Train,Ag8Au,9,3,105.53,105.97,105.98,"Ag,Au"
+Inorganic Cluster,Train,AgAu2,3,6,88.52,88.52,88.52,"Ag,Au"
+Inorganic Cluster,Train,AgAu3,4,3,88.34,91.77,91.79,"Ag,Au"
+Inorganic Cluster,Train,AgAu4,5,2,97.4,102.29,107.18,"Ag,Au"
+Inorganic Cluster,Train,AgAu5,6,3,103.43,103.56,103.66,"Ag,Au"
+Inorganic Cluster,Train,AgAu6,7,2,102.06,102.08,102.11,"Ag,Au"
+Inorganic Cluster,Train,AgAu7,8,3,102.12,102.72,106.56,"Ag,Au"
+Inorganic Cluster,Train,AgAu8O,10,6,108.8,109.08,110.9,"Ag,Au,O"
+Inorganic Cluster,Train,As7,7,2,95.07,95.11,95.15,As
+Inorganic Cluster,Train,Au10,10,1,111.06,111.06,111.06,Au
+Inorganic Cluster,Train,Au13,13,4,124.67,125.16,126.49,Au
+Inorganic Cluster,Train,Au13O2,15,1,144.47,144.47,144.47,"Au,O"
+Inorganic Cluster,Train,Au15,15,2,128.95,131.02,133.1,Au
+Inorganic Cluster,Train,Au2Cu3,5,2,89.72,89.77,89.82,"Au,Cu"
+Inorganic Cluster,Train,Au2Cu4,6,2,91.36,92.29,93.23,"Au,Cu"
+Inorganic Cluster,Train,Au2Cu5,7,9,94.95,95.21,98.44,"Au,Cu"
+Inorganic Cluster,Train,Au2Cu6,8,16,98.06,98.94,99.46,"Au,Cu"
+Inorganic Cluster,Train,Au2Cu7,9,17,100.25,102.47,103.0,"Au,Cu"
+Inorganic Cluster,Train,Au2O,3,3,88.52,88.52,88.52,"Au,O"
+Inorganic Cluster,Train,Au3,3,6,88.52,88.52,88.52,Au
+Inorganic Cluster,Train,Au3Cu2,5,6,90.07,95.18,105.03,"Au,Cu"
+Inorganic Cluster,Train,Au3Cu2O,6,3,101.98,103.01,112.56,"Au,Cu,O"
+Inorganic Cluster,Train,Au3Cu3,6,2,91.58,94.98,98.38,"Au,Cu"
+Inorganic Cluster,Train,Au3Cu4,7,5,95.43,95.62,98.58,"Au,Cu"
+Inorganic Cluster,Train,Au3Cu6,9,7,102.53,103.08,103.32,"Au,Cu"
+Inorganic Cluster,Train,Au3O2,5,11,103.42,105.94,106.93,"Au,O"
+Inorganic Cluster,Train,Au3OW,5,2,99.39,99.9,100.41,"Au,O,W"
+Inorganic Cluster,Train,Au3W,4,3,97.62,98.94,100.01,"Au,W"
+Inorganic Cluster,Train,Au4,4,15,88.17,94.39,107.46,Au
+Inorganic Cluster,Train,Au4Cu,5,11,90.83,96.54,107.25,"Au,Cu"
+Inorganic Cluster,Train,Au4Cu3,7,14,96.13,96.65,100.07,"Au,Cu"
+Inorganic Cluster,Train,Au4Cu3O2,9,2,111.92,112.94,113.97,"Au,Cu,O"
+Inorganic Cluster,Train,Au4Cu4,8,6,99.07,100.04,101.11,"Au,Cu"
+Inorganic Cluster,Train,Au4Cu5,9,9,102.53,103.31,104.01,"Au,Cu"
+Inorganic Cluster,Train,Au4O,5,4,101.12,106.04,107.09,"Au,O"
+Inorganic Cluster,Train,Au5,5,15,91.17,104.62,110.22,Au
+Inorganic Cluster,Train,Au5Cu2,7,3,96.76,96.76,98.86,"Au,Cu"
+Inorganic Cluster,Train,Au5Cu3,8,11,100.17,100.65,102.5,"Au,Cu"
+Inorganic Cluster,Train,Au5Cu4,9,12,103.76,104.47,106.79,"Au,Cu"
+Inorganic Cluster,Train,Au5O2,7,1,107.21,107.21,107.21,"Au,O"
+Inorganic Cluster,Train,Au5W,6,4,103.65,104.36,105.23,"Au,W"
+Inorganic Cluster,Train,Au6,6,20,95.49,103.58,108.69,Au
+Inorganic Cluster,Train,Au6Cu,7,3,97.48,98.93,100.69,"Au,Cu"
+Inorganic Cluster,Train,Au6Cu2,8,4,100.75,101.56,102.55,"Au,Cu"
+Inorganic Cluster,Train,Au6Cu3,9,11,104.4,104.92,110.52,"Au,Cu"
+Inorganic Cluster,Train,Au6Cu3O,10,7,106.3,107.37,107.83,"Au,Cu,O"
+Inorganic Cluster,Train,Au6O,7,7,103.47,107.92,110.62,"Au,O"
+Inorganic Cluster,Train,Au7Cu,8,5,101.52,102.07,102.77,"Au,Cu"
+Inorganic Cluster,Train,Au7Cu2,9,6,105.02,105.82,108.03,"Au,Cu"
+Inorganic Cluster,Train,Au7O,8,1,109.31,109.31,109.31,"Au,O"
+Inorganic Cluster,Train,Au7O2,9,6,114.65,119.44,123.87,"Au,O"
+Inorganic Cluster,Train,Au8,8,31,102.04,112.9,122.87,Au
+Inorganic Cluster,Train,Au9,9,9,106.22,111.35,120.97,Au
+Inorganic Cluster,Train,Au9W,10,5,111.53,115.11,116.0,"Au,W"
+Inorganic Cluster,Train,AuCu2O,4,3,97.74,99.0,100.89,"Au,Cu,O"
+Inorganic Cluster,Train,AuCu3,4,4,87.04,87.33,89.53,"Au,Cu"
+Inorganic Cluster,Train,AuCu5,6,1,90.82,90.82,90.82,"Au,Cu"
+Inorganic Cluster,Train,AuCu6,7,3,94.45,101.43,103.7,"Au,Cu"
+Inorganic Cluster,Train,AuCu7,8,14,97.42,98.26,98.77,"Au,Cu"
+Inorganic Cluster,Train,AuCu8,9,12,99.64,101.36,102.32,"Au,Cu"
+Inorganic Cluster,Train,B5,5,2,96.28,96.8,97.32,B
+Inorganic Cluster,Train,B6,6,3,97.37,102.78,104.77,B
+Inorganic Cluster,Train,B7,7,2,94.73,94.73,94.73,B
+Inorganic Cluster,Train,B8,8,12,92.58,94.86,109.17,B
+Inorganic Cluster,Train,B9,9,6,95.16,96.84,97.9,B
+Inorganic Cluster,Train,Be4,4,1,98.44,98.44,98.44,Be
+Inorganic Cluster,Train,Be5,5,3,88.29,88.34,108.54,Be
+Inorganic Cluster,Train,Be6,6,3,96.33,96.35,103.88,Be
+Inorganic Cluster,Train,Be7,7,6,92.44,94.9,109.36,Be
+Inorganic Cluster,Train,Be8,8,20,94.6,95.21,100.12,Be
+Inorganic Cluster,Train,Bi6,6,6,100.59,103.38,103.43,Bi
+Inorganic Cluster,Train,Bi7,7,25,102.22,106.77,117.05,Bi
+Inorganic Cluster,Train,Bi8,8,4,107.66,117.4,118.61,Bi
+Inorganic Cluster,Train,Bi9,9,6,114.96,117.03,129.21,Bi
+Inorganic Cluster,Train,C5,5,1,93.07,93.07,93.07,C
+Inorganic Cluster,Train,C6,6,3,94.14,98.03,99.16,C
+Inorganic Cluster,Train,C7,7,4,92.97,102.58,105.56,C
+Inorganic Cluster,Train,C9,9,1,102.14,102.14,102.14,C
+Inorganic Cluster,Train,Cd5,5,2,95.42,95.52,95.62,Cd
+Inorganic Cluster,Train,Cd6,6,25,102.45,110.34,129.25,Cd
+Inorganic Cluster,Train,Cd8,8,13,110.79,116.11,121.59,Cd
+Inorganic Cluster,Train,Cd9,9,7,111.25,120.44,131.68,Cd
+Inorganic Cluster,Train,Cr5,5,5,90.72,91.44,96.35,Cr
+Inorganic Cluster,Train,Cr6,6,1,93.7,93.7,93.7,Cr
+Inorganic Cluster,Train,Cs6,6,1,171.86,171.86,171.86,Cs
+Inorganic Cluster,Train,Cs7,7,13,183.46,190.1,195.03,Cs
+Inorganic Cluster,Train,Cs8,8,7,194.31,199.13,204.91,Cs
+Inorganic Cluster,Train,Cs9,9,4,205.11,205.74,212.68,Cs
+Inorganic Cluster,Train,Ga5,5,3,107.05,115.88,117.76,Ga
+Inorganic Cluster,Train,Ga6,6,2,108.07,118.34,128.6,Ga
+Inorganic Cluster,Train,Ga7,7,10,96.04,102.3,104.61,Ga
+Inorganic Cluster,Train,Ga8,8,3,101.2,101.51,112.17,Ga
+Inorganic Cluster,Train,Ga9,9,4,105.66,106.25,106.7,Ga
+Inorganic Cluster,Train,Ge5,5,1,93.98,93.98,93.98,Ge
+Inorganic Cluster,Train,Ge9,9,2,104.79,107.4,110.01,Ge
+Inorganic Cluster,Train,Hf8,8,2,102.69,105.44,108.2,Hf
+Inorganic Cluster,Train,Hg5,5,9,115.28,115.48,251.58,Hg
+Inorganic Cluster,Train,Hg6,6,23,104.94,114.99,143.39,Hg
+Inorganic Cluster,Train,Hg7,7,24,110.6,120.08,131.64,Hg
+Inorganic Cluster,Train,Hg8,8,4,111.88,117.52,127.93,Hg
+Inorganic Cluster,Train,Hg9,9,2,116.99,120.05,123.11,Hg
+Inorganic Cluster,Train,In6,6,2,100.77,100.91,101.06,In
+Inorganic Cluster,Train,In7,7,12,101.18,106.9,118.85,In
+Inorganic Cluster,Train,In8,8,4,107.2,107.3,110.45,In
+Inorganic Cluster,Train,In9,9,2,113.9,114.0,114.1,In
+Inorganic Cluster,Train,Ir5,5,1,105.5,105.5,105.5,Ir
+Inorganic Cluster,Train,Ir7,7,1,102.04,102.04,102.04,Ir
+Inorganic Cluster,Train,Ir9,9,13,100.99,105.45,111.26,Ir
+Inorganic Cluster,Train,K5,5,14,122.39,128.86,136.76,K
+Inorganic Cluster,Train,K6,6,29,127.68,130.78,145.44,K
+Inorganic Cluster,Train,K7,7,37,136.54,140.69,141.08,K
+Inorganic Cluster,Train,K8,8,8,145.97,146.14,149.47,K
+Inorganic Cluster,Train,K9,9,9,148.31,148.72,156.52,K
+Inorganic Cluster,Train,Li5,5,1,94.96,94.96,94.96,Li
+Inorganic Cluster,Train,Li6,6,3,100.6,100.61,100.73,Li
+Inorganic Cluster,Train,Li7,7,20,102.67,102.8,109.24,Li
+Inorganic Cluster,Train,Li8,8,7,107.56,107.82,110.32,Li
+Inorganic Cluster,Train,Li9,9,10,109.27,109.55,117.59,Li
+Inorganic Cluster,Train,Mg6,6,4,102.71,104.87,110.22,Mg
+Inorganic Cluster,Train,Mg7,7,20,105.13,108.32,122.27,Mg
+Inorganic Cluster,Train,Mg8,8,5,107.24,108.65,113.6,Mg
+Inorganic Cluster,Train,Mn5,5,4,87.9,88.37,88.4,Mn
+Inorganic Cluster,Train,Mn6,6,2,96.5,96.55,96.59,Mn
+Inorganic Cluster,Train,Mn7,7,2,93.04,93.5,93.96,Mn
+Inorganic Cluster,Train,Mn8,8,1,102.34,102.34,102.34,Mn
+Inorganic Cluster,Train,Mo5,5,3,89.02,89.02,89.05,Mo
+Inorganic Cluster,Train,Mo6,6,16,90.99,93.35,105.61,Mo
+Inorganic Cluster,Train,Mo8,8,4,97.07,98.26,100.76,Mo
+Inorganic Cluster,Train,Mo9,9,1,103.01,103.01,103.01,Mo
+Inorganic Cluster,Train,Na6,6,4,108.29,108.69,108.82,Na
+Inorganic Cluster,Train,Na7,7,21,112.03,116.87,124.99,Na
+Inorganic Cluster,Train,Na8,8,4,117.0,117.87,118.79,Na
+Inorganic Cluster,Train,Na9,9,4,119.96,121.79,125.92,Na
+Inorganic Cluster,Train,Nb9,9,3,101.33,102.0,104.95,Nb
+Inorganic Cluster,Train,P7,7,15,92.97,96.27,108.57,P
+Inorganic Cluster,Train,P8,8,4,96.08,101.33,108.59,P
+Inorganic Cluster,Train,Pb8,8,1,108.32,108.32,108.32,Pb
+Inorganic Cluster,Train,Pb9,9,2,114.56,115.13,115.71,Pb
+Inorganic Cluster,Train,Pd5,5,1,90.37,90.37,90.37,Pd
+Inorganic Cluster,Train,Pd8,8,2,99.69,100.07,100.46,Pd
+Inorganic Cluster,Train,Pd9,9,2,103.71,103.86,104.01,Pd
+Inorganic Cluster,Train,Pt9,9,1,105.25,105.25,105.25,Pt
+Inorganic Cluster,Train,Rb6,6,10,133.31,137.08,137.12,Rb
+Inorganic Cluster,Train,Rb7,7,18,145.79,148.91,149.43,Rb
+Inorganic Cluster,Train,Rb8,8,8,153.92,156.29,176.48,Rb
+Inorganic Cluster,Train,Rb9,9,4,160.3,160.59,163.41,Rb
+Inorganic Cluster,Train,Re5,5,2,89.19,89.19,89.19,Re
+Inorganic Cluster,Train,Re7,7,8,94.08,95.92,97.29,Re
+Inorganic Cluster,Train,Re8,8,7,97.25,100.75,106.38,Re
+Inorganic Cluster,Train,Re9,9,8,100.5,102.51,106.99,Re
+Inorganic Cluster,Train,Rh6,6,2,91.49,91.49,91.49,Rh
+Inorganic Cluster,Train,Rh7,7,25,94.7,95.55,102.85,Rh
+Inorganic Cluster,Train,Rh8,8,1,97.75,97.75,97.75,Rh
+Inorganic Cluster,Train,Rh9,9,8,101.86,103.86,108.43,Rh
+Inorganic Cluster,Train,Ru7,7,9,93.82,95.25,99.46,Ru
+Inorganic Cluster,Train,S10,10,30,109.22,114.73,127.03,S
+Inorganic Cluster,Train,S11,11,19,113.36,117.99,126.05,S
+Inorganic Cluster,Train,S12,12,26,117.45,122.89,146.26,S
+Inorganic Cluster,Train,S13,13,42,119.41,125.76,140.95,S
+Inorganic Cluster,Train,S14,14,54,115.41,130.06,140.28,S
+Inorganic Cluster,Train,S15,15,25,131.42,136.87,143.74,S
+Inorganic Cluster,Train,S16,16,28,133.42,140.78,156.12,S
+Inorganic Cluster,Train,S17,17,14,141.73,147.16,157.85,S
+Inorganic Cluster,Train,S18,18,24,145.72,149.68,159.65,S
+Inorganic Cluster,Train,S19,19,22,149.41,160.7,169.91,S
+Inorganic Cluster,Train,S6,6,14,91.56,96.76,103.71,S
+Inorganic Cluster,Train,S7,7,17,97.04,102.37,114.07,S
+Inorganic Cluster,Train,S8,8,20,100.41,106.68,115.11,S
+Inorganic Cluster,Train,S9,9,25,104.22,109.05,115.87,S
+Inorganic Cluster,Train,Sb10,10,33,118.62,122.35,135.04,Sb
+Inorganic Cluster,Train,Sb11,11,40,123.82,129.14,139.87,Sb
+Inorganic Cluster,Train,Sb12,12,33,127.15,133.34,146.49,Sb
+Inorganic Cluster,Train,Sb13,13,60,134.19,139.12,154.65,Sb
+Inorganic Cluster,Train,Sb14,14,33,140.12,145.93,152.49,Sb
+Inorganic Cluster,Train,Sb15,15,29,145.8,151.79,155.83,Sb
+Inorganic Cluster,Train,Sb16,16,30,152.1,156.11,162.41,Sb
+Inorganic Cluster,Train,Sb17,17,27,150.85,162.19,168.01,Sb
+Inorganic Cluster,Train,Sb18,18,30,161.2,169.57,182.76,Sb
+Inorganic Cluster,Train,Sb19,19,29,161.13,169.82,185.45,Sb
+Inorganic Cluster,Train,Sb6,6,19,100.39,103.5,113.76,Sb
+Inorganic Cluster,Train,Sb7,7,21,104.0,107.96,110.62,Sb
+Inorganic Cluster,Train,Sb8,8,26,107.05,113.19,124.74,Sb
+Inorganic Cluster,Train,Sb9,9,27,115.32,120.57,128.69,Sb
+Inorganic Cluster,Train,Sc13,13,1,123.44,123.44,123.44,Sc
+Inorganic Cluster,Train,Sc4,4,1,89.37,89.37,89.37,Sc
+Inorganic Cluster,Train,Sc6,6,2,94.8,96.31,97.81,Sc
+Inorganic Cluster,Train,Se11,11,28,115.24,123.31,140.19,Se
+Inorganic Cluster,Train,Se12,12,26,119.73,129.26,141.67,Se
+Inorganic Cluster,Train,Se13,13,48,121.38,129.16,145.26,Se
+Inorganic Cluster,Train,Se14,14,20,128.47,136.15,141.93,Se
+Inorganic Cluster,Train,Se15,15,17,131.21,143.06,152.62,Se
+Inorganic Cluster,Train,Se16,16,36,137.22,147.58,169.67,Se
+Inorganic Cluster,Train,Se17,17,15,136.68,151.64,158.18,Se
+Inorganic Cluster,Train,Se18,18,18,146.34,158.66,178.28,Se
+Inorganic Cluster,Train,Se19,19,22,148.55,162.49,172.94,Se
+Inorganic Cluster,Train,Se6,6,14,94.84,100.1,106.12,Se
+Inorganic Cluster,Train,Se7,7,18,98.46,106.21,112.25,Se
+Inorganic Cluster,Train,Se8,8,20,104.3,109.48,118.36,Se
+Inorganic Cluster,Train,Se9,9,25,108.64,116.09,130.48,Se
+Inorganic Cluster,Train,Si10,10,35,103.41,107.96,116.07,Si
+Inorganic Cluster,Train,Si11,11,37,107.26,109.59,120.12,Si
+Inorganic Cluster,Train,Si12,12,35,110.12,113.41,125.14,Si
+Inorganic Cluster,Train,Si13,13,71,114.04,117.92,126.86,Si
+Inorganic Cluster,Train,Si14,14,42,117.8,121.79,132.54,Si
+Inorganic Cluster,Train,Si15,15,38,118.39,124.91,139.6,Si
+Inorganic Cluster,Train,Si16,16,47,126.09,131.41,146.71,Si
+Inorganic Cluster,Train,Si17,17,37,127.79,135.26,141.23,Si
+Inorganic Cluster,Train,Si19,19,36,135.79,143.14,148.35,Si
+Inorganic Cluster,Train,Si5,5,1,92.67,92.67,92.67,Si
+Inorganic Cluster,Train,Si7,7,4,94.73,96.27,99.9,Si
+Inorganic Cluster,Train,Si8,8,15,98.36,99.96,110.26,Si
+Inorganic Cluster,Train,Si9,9,32,100.45,104.35,117.01,Si
+Inorganic Cluster,Train,Sn10,10,4,118.48,118.68,119.17,Sn
+Inorganic Cluster,Train,Sn12,12,4,129.66,134.43,139.26,Sn
+Inorganic Cluster,Train,Sn14,14,6,136.46,139.1,142.18,Sn
+Inorganic Cluster,Train,Sn15,15,2,144.58,145.12,145.66,Sn
+Inorganic Cluster,Train,Sn16,16,6,149.54,150.88,153.72,Sn
+Inorganic Cluster,Train,Sn18,18,2,155.49,155.98,156.46,Sn
+Inorganic Cluster,Train,Sn8,8,4,108.11,109.38,110.72,Sn
+Inorganic Cluster,Train,Sn9,9,2,115.06,115.5,115.93,Sn
+Inorganic Cluster,Train,Sr10,10,28,144.48,148.85,168.38,Sr
+Inorganic Cluster,Train,Sr11,11,28,150.57,159.29,194.86,Sr
+Inorganic Cluster,Train,Sr12,12,26,158.93,165.26,199.63,Sr
+Inorganic Cluster,Train,Sr13,13,19,161.12,171.56,212.17,Sr
+Inorganic Cluster,Train,Sr14,14,24,170.29,178.53,213.06,Sr
+Inorganic Cluster,Train,Sr15,15,34,174.32,185.43,227.93,Sr
+Inorganic Cluster,Train,Sr16,16,23,184.98,194.99,245.09,Sr
+Inorganic Cluster,Train,Sr17,17,14,189.78,195.55,204.41,Sr
+Inorganic Cluster,Train,Sr18,18,19,195.33,208.18,225.35,Sr
+Inorganic Cluster,Train,Sr19,19,14,200.67,209.18,213.09,Sr
+Inorganic Cluster,Train,Sr8,8,17,130.0,135.55,152.71,Sr
+Inorganic Cluster,Train,Sr9,9,11,137.0,141.4,163.5,Sr
+Inorganic Cluster,Train,Ta10,10,2,107.21,107.64,108.07,Ta
+Inorganic Cluster,Train,Ta9,9,2,102.05,102.07,102.1,Ta
+Inorganic Cluster,Train,Te10,10,38,124.45,130.9,154.49,Te
+Inorganic Cluster,Train,Te11,11,31,129.49,134.19,142.79,Te
+Inorganic Cluster,Train,Te12,12,31,127.83,139.58,168.64,Te
+Inorganic Cluster,Train,Te13,13,57,136.19,145.43,156.93,Te
+Inorganic Cluster,Train,Te14,14,32,136.39,149.89,158.87,Te
+Inorganic Cluster,Train,Te15,15,47,147.52,155.9,172.3,Te
+Inorganic Cluster,Train,Te16,16,32,146.5,158.64,166.92,Te
+Inorganic Cluster,Train,Te17,17,34,148.23,165.91,175.11,Te
+Inorganic Cluster,Train,Te18,18,33,166.52,172.36,185.39,Te
+Inorganic Cluster,Train,Te19,19,27,168.55,175.96,193.49,Te
+Inorganic Cluster,Train,Te6,6,13,101.01,108.7,116.72,Te
+Inorganic Cluster,Train,Te8,8,23,114.39,119.28,131.98,Te
+Inorganic Cluster,Train,Te9,9,27,119.09,124.8,130.47,Te
+Inorganic Cluster,Train,Tl10,10,41,121.08,123.29,134.6,Tl
+Inorganic Cluster,Train,Tl11,11,35,125.8,129.01,139.75,Tl
+Inorganic Cluster,Train,Tl12,12,28,131.61,133.76,141.54,Tl
+Inorganic Cluster,Train,Tl13,13,55,134.47,139.99,149.32,Tl
+Inorganic Cluster,Train,Tl14,14,24,137.32,143.06,148.11,Tl
+Inorganic Cluster,Train,Tl15,15,22,142.93,146.09,152.46,Tl
+Inorganic Cluster,Train,Tl16,16,29,145.0,152.47,161.21,Tl
+Inorganic Cluster,Train,Tl17,17,27,151.05,156.22,161.6,Tl
+Inorganic Cluster,Train,Tl18,18,26,159.9,162.83,169.31,Tl
+Inorganic Cluster,Train,Tl6,6,16,101.57,106.91,119.69,Tl
+Inorganic Cluster,Train,Tl8,8,16,110.59,111.35,123.1,Tl
+Inorganic Cluster,Train,Tl9,9,25,116.81,117.12,127.49,Tl
+Inorganic Cluster,Train,V11,11,2,107.47,107.52,107.56,V
+Inorganic Cluster,Train,V13,13,16,110.83,113.37,115.15,V
+Inorganic Cluster,Train,V15,15,4,117.0,119.53,121.71,V
+Inorganic Cluster,Train,V9,9,12,99.12,99.49,102.64,V
+Inorganic Cluster,Train,W10,10,8,104.01,106.83,107.98,W
+Inorganic Cluster,Train,W11,11,6,107.62,109.74,110.52,W
+Inorganic Cluster,Train,W13,13,4,114.04,117.19,118.93,W
+Inorganic Cluster,Train,W6,6,1,92.42,92.42,92.42,W
+Inorganic Cluster,Train,W7,7,1,94.66,94.66,94.66,W
+Inorganic Cluster,Train,W8,8,4,97.71,98.54,99.14,W
+Inorganic Cluster,Train,W9,9,3,101.21,102.03,103.48,W
+Inorganic Cluster,Train,Y11,11,1,129.2,129.2,129.2,Y
+Inorganic Cluster,Train,Zn10,10,6,102.65,112.27,119.12,Zn
+Inorganic Cluster,Train,Zn11,11,5,108.67,112.23,118.82,Zn
+Inorganic Cluster,Train,Zn12,12,4,113.02,116.69,121.01,Zn
+Inorganic Cluster,Train,Zn13,13,28,113.19,116.94,129.77,Zn
+Inorganic Cluster,Train,Zn14,14,5,116.42,120.86,141.06,Zn
+Inorganic Cluster,Train,Zn15,15,3,119.06,121.8,123.0,Zn
+Inorganic Cluster,Train,Zn17,17,3,124.24,124.81,125.73,Zn
+Inorganic Cluster,Train,Zn18,18,4,125.34,125.78,128.23,Zn
+Inorganic Cluster,Train,Zn19,19,2,127.81,128.1,128.39,Zn
+Inorganic Cluster,Train,Zn3,3,2,88.52,88.52,88.52,Zn
+Inorganic Cluster,Train,Zn5,5,4,89.48,93.54,108.04,Zn
+Inorganic Cluster,Train,Zn6,6,4,95.43,101.4,103.72,Zn
+Inorganic Cluster,Train,Zn7,7,5,97.69,102.72,111.16,Zn
+Inorganic Cluster,Train,Zn8,8,4,104.54,108.32,119.47,Zn
+Inorganic Cluster,Train,Zn9,9,4,101.78,103.35,106.86,Zn
+Inorganic Cluster,Train,Zr11,11,1,115.27,115.27,115.27,Zr
+Inorganic Cluster,Train,Zr3,3,2,88.52,88.52,88.52,Zr
+Inorganic Cluster,Train,Zr5,5,1,91.54,91.54,91.54,Zr
+Inorganic Cluster,Train,Zr8,8,3,102.47,102.48,103.67,Zr
+Inorganic Cluster,Validation,Au2Cu2,4,3,87.53,89.83,90.37,"Au,Cu"
+Inorganic Cluster,Validation,Au2Cu3O,6,3,93.16,99.15,99.48,"Au,Cu,O"
+Inorganic Cluster,Validation,Au3O2W,6,2,105.16,105.39,105.62,"Au,O,W"
+Inorganic Cluster,Validation,Au8Cu,9,12,105.38,106.89,112.3,"Au,Cu"
+Inorganic Cluster,Validation,AuCu2,3,2,88.52,88.52,88.52,"Au,Cu"
+Inorganic Cluster,Validation,Mg9,9,4,109.5,114.31,124.41,Mg
+Inorganic Cluster,Validation,P9,9,5,99.84,100.11,109.89,P
+Inorganic Cluster,Validation,Ru6,6,7,91.14,92.87,98.77,Ru
+Inorganic Cluster,Validation,Sc8,8,2,104.84,105.67,106.49,Sc
+Inorganic Cluster,Validation,Se10,10,6,109.3,112.23,118.24,Se
+Inorganic Cluster,Validation,Si18,18,8,132.43,142.58,148.99,Si
+Inorganic Cluster,Validation,Sn11,11,4,120.76,122.49,124.14,Sn
+Inorganic Cluster,Validation,Sn13,13,23,129.57,135.05,144.27,Sn
+Inorganic Cluster,Validation,Ta13,13,8,115.55,117.68,119.24,Ta
+Inorganic Cluster,Validation,Te7,7,5,106.98,110.2,112.71,Te
+Inorganic Cluster,Validation,Tl19,19,1,173.5,173.5,173.5,Tl
+Inorganic Cluster,Validation,Tl7,7,5,113.3,123.52,124.16,Tl
+Inorganic Cluster,Validation,Zn16,16,2,123.37,125.9,128.43,Zn
+Inorganic Cluster,Test,Ag2Au,3,3,88.52,88.52,88.52,"Ag,Au"
+Inorganic Cluster,Test,Ag4Au3,7,5,101.85,106.21,107.44,"Ag,Au"
+Inorganic Cluster,Test,Au3Cu5,8,10,98.41,99.34,100.91,"Au,Cu"
+Inorganic Cluster,Test,Au4Cu3O,8,4,100.2,102.94,106.47,"Au,Cu,O"
+Inorganic Cluster,Test,Au7,7,21,98.19,108.6,112.74,Au
+Inorganic Cluster,Test,B4,4,1,90.74,90.74,90.74,B
+Inorganic Cluster,Test,Be9,9,3,96.59,103.6,104.15,Be
+Inorganic Cluster,Test,C4,4,1,89.14,89.14,89.14,C
+Inorganic Cluster,Test,Cd7,7,33,107.76,116.25,133.14,Cd
+Inorganic Cluster,Test,Mo7,7,14,93.76,97.2,111.04,Mo
+Inorganic Cluster,Test,P5,5,3,88.27,88.27,88.27,P
+Inorganic Cluster,Test,Pd7,7,1,96.27,96.27,96.27,Pd
+Inorganic Cluster,Test,Ta11,11,2,109.39,110.81,112.23,Ta
+Inorganic Cluster,Test,Ta15,15,2,125.19,126.43,127.67,Ta
+Inorganic Cluster,Test,Tl5,5,2,112.44,113.12,113.81,Tl
+Inorganic Cluster,Test,Y13,13,7,133.24,134.4,138.03,Y
+Inorganic Cluster,Test,Y4,4,1,122.17,122.17,122.17,Y
+Organic Molecule (QM9),Train,C2H2N4O2,10,20,100.54,101.95,112.63,"C,H,N,O"
+Organic Molecule (QM9),Train,C2H2N4O3,11,8,103.39,105.76,109.11,"C,H,N,O"
+Organic Molecule (QM9),Train,C2H2N6,10,6,100.76,101.01,105.56,"C,H,N"
+Organic Molecule (QM9),Train,C2H2N6O,11,9,104.03,104.94,113.03,"C,H,N,O"
+Organic Molecule (QM9),Train,C2H3N5,10,5,100.57,101.38,102.3,"C,H,N"
+Organic Molecule (QM9),Train,C2H4N2O2,10,4,99.92,101.74,104.59,"C,H,N,O"
+Organic Molecule (QM9),Train,C2H4N4,10,8,100.49,101.51,102.42,"C,H,N"
+Organic Molecule (QM9),Train,C2H4N6,12,10,105.73,108.42,112.32,"C,H,N"
+Organic Molecule (QM9),Train,C2H5N3O,11,2,102.85,104.53,106.2,"C,H,N,O"
+Organic Molecule (QM9),Train,C2H5N5,12,10,106.39,107.11,110.74,"C,H,N"
+Organic Molecule (QM9),Train,C2H5N5O,13,1,109.46,109.46,109.46,"C,H,N,O"
+Organic Molecule (QM9),Train,C2H5N7,14,4,111.91,113.78,114.79,"C,H,N"
+Organic Molecule (QM9),Train,C2H5NO2,10,3,99.53,101.06,102.61,"C,H,N,O"
+Organic Molecule (QM9),Train,C2H6O2,10,1,98.18,98.18,98.18,"C,H,O"
+Organic Molecule (QM9),Train,C2HN3O4,10,2,104.42,104.51,104.6,"C,H,N,O"
+Organic Molecule (QM9),Train,C2HN5O2,10,7,101.18,102.88,104.46,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H2N2O3,10,20,100.5,102.17,106.18,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H2N2O4,11,20,105.03,106.46,109.87,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H2N4O,10,12,100.97,102.68,105.7,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H2N4O2,11,12,104.53,107.51,115.54,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H2N6,11,4,104.11,104.86,107.39,"C,H,N"
+Organic Molecule (QM9),Train,C3H3N3O2,11,12,103.94,104.66,105.4,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H3N5,11,12,103.4,104.31,112.71,"C,H,N"
+Organic Molecule (QM9),Train,C3H3N5O,12,12,107.59,109.15,111.45,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H3NO3,10,11,100.48,102.26,106.17,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H4N2O,10,12,100.58,101.59,105.35,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H4N2O2,11,20,103.49,104.73,111.09,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H4N4,11,12,103.07,103.8,106.96,"C,H,N"
+Organic Molecule (QM9),Train,C3H4N4O,12,20,105.6,107.44,117.52,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H4N4O2,13,20,108.54,110.96,114.31,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H4N6,13,20,109.38,111.28,114.78,"C,H,N"
+Organic Molecule (QM9),Train,C3H4O3,10,7,99.75,100.59,104.16,"C,H,O"
+Organic Molecule (QM9),Train,C3H5N3,11,12,102.71,104.35,105.64,"C,H,N"
+Organic Molecule (QM9),Train,C3H5N3O2,13,12,108.78,111.35,113.79,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H5N5O,14,12,111.5,113.49,115.37,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H5NO,10,9,99.33,100.43,101.99,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H5NO2,11,12,102.11,104.51,108.56,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H6N2,11,2,102.93,103.23,103.54,"C,H,N"
+Organic Molecule (QM9),Train,C3H6N2O,12,12,104.07,106.12,112.72,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H6N2O2,13,12,109.76,112.14,116.6,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H6N2O3,14,7,109.77,114.04,118.01,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H6N4,13,12,108.47,111.1,113.36,"C,H,N"
+Organic Molecule (QM9),Train,C3H6N4O,14,20,110.76,113.11,118.05,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H6N4O2,15,17,113.1,116.27,119.38,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H6O,10,5,98.39,99.5,99.69,"C,H,O"
+Organic Molecule (QM9),Train,C3H6O2,11,10,100.78,101.87,106.87,"C,H,O"
+Organic Molecule (QM9),Train,C3H7N,11,1,101.67,101.67,101.67,"C,H,N"
+Organic Molecule (QM9),Train,C3H7N3,13,1,107.49,107.49,107.49,"C,H,N"
+Organic Molecule (QM9),Train,C3H7N3O,14,8,110.7,113.04,117.58,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H7N3O2,15,12,113.83,115.24,120.97,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H7N5,15,12,112.74,116.06,121.03,"C,H,N"
+Organic Molecule (QM9),Train,C3H7N5O,16,12,114.81,117.74,124.22,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H7NO3,14,4,107.98,108.82,114.14,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H8,11,1,100.68,100.68,100.68,"C,H"
+Organic Molecule (QM9),Train,C3H8N2O,14,3,109.22,114.24,114.98,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H8N2O2,15,2,110.09,113.57,117.05,"C,H,N,O"
+Organic Molecule (QM9),Train,C3H8N6,17,1,117.16,117.16,117.16,"C,H,N"
+Organic Molecule (QM9),Train,C3H8O,12,3,102.81,104.09,106.29,"C,H,O"
+Organic Molecule (QM9),Train,C3H8O3,14,1,107.12,107.12,107.12,"C,H,O"
+Organic Molecule (QM9),Train,C3HN3O3,10,12,102.74,104.3,114.44,"C,H,N,O"
+Organic Molecule (QM9),Train,C3HN5O,10,9,101.44,105.01,113.44,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H10,14,2,106.57,107.45,108.33,"C,H"
+Organic Molecule (QM9),Train,C4H10N2O,17,5,116.97,120.65,125.38,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H10N2O3,19,5,117.6,120.29,124.51,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H10N4,18,1,117.94,117.94,117.94,"C,H,N"
+Organic Molecule (QM9),Train,C4H10N4O,19,2,120.39,127.31,134.23,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H10O,15,7,108.26,111.64,118.21,"C,H,O"
+Organic Molecule (QM9),Train,C4H10O2,16,11,111.42,113.72,118.98,"C,H,O"
+Organic Molecule (QM9),Train,C4H10O4,18,2,115.12,116.44,117.77,"C,H,O"
+Organic Molecule (QM9),Train,C4H2N2O2,10,12,101.35,103.38,108.6,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H2N4O,11,12,105.4,107.49,118.08,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H2O5,11,5,104.43,105.61,109.16,"C,H,O"
+Organic Molecule (QM9),Train,C4H3N3,10,12,102.96,103.45,106.97,"C,H,N"
+Organic Molecule (QM9),Train,C4H3N3O,11,12,105.74,106.86,108.14,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H3NO2,10,12,100.98,102.81,117.49,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H3NO3,11,20,103.42,104.41,108.34,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H3NO4,12,12,106.75,109.05,113.42,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H4N2,10,6,100.31,101.75,107.11,"C,H,N"
+Organic Molecule (QM9),Train,C4H4N2O,11,12,103.09,103.91,104.58,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H4N2O2,12,12,105.68,107.26,112.36,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H4N2O3,13,12,109.77,111.83,116.57,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H4N4O,13,12,110.09,112.6,114.57,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H5N,10,3,100.41,100.65,104.06,"C,H,N"
+Organic Molecule (QM9),Train,C4H5N3,12,20,106.0,107.05,109.12,"C,H,N"
+Organic Molecule (QM9),Train,C4H5N3O2,14,12,112.57,114.2,115.23,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H5NO,11,12,103.35,104.74,118.95,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H5NO2,12,12,106.36,108.48,111.83,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H5NO3,13,12,110.01,111.1,113.24,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H5NO4,14,20,109.89,113.54,118.77,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H6,10,2,104.31,110.13,115.95,"C,H"
+Organic Molecule (QM9),Train,C4H6N2,12,17,103.72,106.18,107.72,"C,H,N"
+Organic Molecule (QM9),Train,C4H6N2O,13,20,109.28,110.86,113.96,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H6N2O2,14,12,111.57,113.1,116.29,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H6N2O3,15,12,114.73,116.88,119.16,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H6N4O,15,12,115.4,116.41,121.53,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H6O,11,10,100.87,102.29,119.98,"C,H,O"
+Organic Molecule (QM9),Train,C4H6O2,12,12,103.85,104.95,108.49,"C,H,O"
+Organic Molecule (QM9),Train,C4H6O3,13,12,106.4,109.93,115.29,"C,H,O"
+Organic Molecule (QM9),Train,C4H6O4,14,12,108.41,114.84,121.15,"C,H,O"
+Organic Molecule (QM9),Train,C4H7N,12,2,105.03,105.28,105.54,"C,H,N"
+Organic Molecule (QM9),Train,C4H7N3,14,20,109.39,112.21,116.82,"C,H,N"
+Organic Molecule (QM9),Train,C4H7N3O2,16,12,116.77,118.79,122.56,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H7N5,16,12,118.15,121.21,123.78,"C,H,N"
+Organic Molecule (QM9),Train,C4H7NO,13,12,105.6,107.57,109.74,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H7NO2,14,12,108.86,112.67,117.47,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H7NO4,16,12,113.0,116.93,120.18,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H8,12,2,102.45,103.08,103.71,"C,H"
+Organic Molecule (QM9),Train,C4H8N2,14,6,108.77,109.67,112.64,"C,H,N"
+Organic Molecule (QM9),Train,C4H8N2O,15,12,110.75,116.16,121.62,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H8N2O3,17,12,117.57,120.16,128.95,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H8N4,16,20,114.55,118.29,124.69,"C,H,N"
+Organic Molecule (QM9),Train,C4H8N4O,17,12,120.88,123.75,127.96,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H8O,13,12,104.78,106.34,107.83,"C,H,O"
+Organic Molecule (QM9),Train,C4H8O2,14,20,106.96,108.77,117.97,"C,H,O"
+Organic Molecule (QM9),Train,C4H8O3,15,12,110.63,114.98,121.69,"C,H,O"
+Organic Molecule (QM9),Train,C4H8O4,16,9,109.97,113.78,120.84,"C,H,O"
+Organic Molecule (QM9),Train,C4H9N3,16,3,112.91,113.54,116.06,"C,H,N"
+Organic Molecule (QM9),Train,C4H9N5,18,12,117.61,122.5,128.49,"C,H,N"
+Organic Molecule (QM9),Train,C4H9NO,15,20,109.63,112.35,122.31,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H9NO3,17,20,113.25,117.55,127.66,"C,H,N,O"
+Organic Molecule (QM9),Train,C4H9NO4,18,9,115.07,117.96,122.68,"C,H,N,O"
+Organic Molecule (QM9),Train,C4HN3O2,10,20,103.22,104.22,117.76,"C,H,N,O"
+Organic Molecule (QM9),Train,C4HN5,10,2,105.7,108.9,112.1,"C,H,N"
+Organic Molecule (QM9),Train,C5H10N2,17,12,115.08,117.8,120.24,"C,H,N"
+Organic Molecule (QM9),Train,C5H10N2O,18,20,116.86,121.8,125.59,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H10N2O2,19,12,123.19,128.29,133.21,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H10O,16,12,110.79,112.71,115.52,"C,H,O"
+Organic Molecule (QM9),Train,C5H10O3,18,12,115.49,118.17,123.21,"C,H,O"
+Organic Molecule (QM9),Train,C5H11N3O,20,12,123.14,129.45,135.85,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H11NO,18,20,116.05,120.96,128.85,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H11NO2,19,20,117.27,123.36,131.76,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H11NO3,20,12,123.21,126.0,129.52,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H12,17,3,111.67,113.95,116.13,"C,H"
+Organic Molecule (QM9),Train,C5H12N4,21,3,123.46,123.88,126.83,"C,H,N"
+Organic Molecule (QM9),Train,C5H12O2,19,12,117.1,120.83,124.44,"C,H,O"
+Organic Molecule (QM9),Train,C5H12O3,20,12,119.44,123.64,129.89,"C,H,O"
+Organic Molecule (QM9),Train,C5H12O4,21,12,121.1,124.34,128.84,"C,H,O"
+Organic Molecule (QM9),Train,C5H2N2O2,11,12,106.07,106.82,110.42,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H2N4,11,10,108.31,110.21,119.5,"C,H,N"
+Organic Molecule (QM9),Train,C5H2O3,10,3,107.88,108.0,118.12,"C,H,O"
+Organic Molecule (QM9),Train,C5H2O4,11,3,105.75,110.97,113.59,"C,H,O"
+Organic Molecule (QM9),Train,C5H3N3,11,12,105.63,108.39,116.66,"C,H,N"
+Organic Molecule (QM9),Train,C5H3N3O,12,20,107.41,109.52,113.57,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H3NO,10,12,103.42,107.57,118.44,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H4N2O,12,12,108.88,112.58,117.12,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H4N2O2,13,12,109.99,114.74,117.93,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H4N4,13,12,109.2,109.93,116.88,"C,H,N"
+Organic Molecule (QM9),Train,C5H4O2,11,12,103.42,106.65,119.77,"C,H,O"
+Organic Molecule (QM9),Train,C5H4O3,12,12,106.08,108.44,112.78,"C,H,O"
+Organic Molecule (QM9),Train,C5H5N,11,6,102.09,108.85,120.88,"C,H,N"
+Organic Molecule (QM9),Train,C5H5N3,13,20,110.94,112.33,116.18,"C,H,N"
+Organic Molecule (QM9),Train,C5H5N3O,14,12,113.96,116.24,117.55,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H5NO,12,20,105.63,106.83,122.68,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H5NO2,13,20,108.61,110.74,122.74,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H5NO3,14,12,113.38,114.51,116.95,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H6N2,13,12,108.72,110.24,125.51,"C,H,N"
+Organic Molecule (QM9),Train,C5H6N2O,14,20,111.49,113.6,121.3,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H6N4,15,20,114.37,116.3,120.58,"C,H,N"
+Organic Molecule (QM9),Train,C5H6O,12,12,104.66,109.4,121.63,"C,H,O"
+Organic Molecule (QM9),Train,C5H6O2,13,12,109.96,111.88,124.63,"C,H,O"
+Organic Molecule (QM9),Train,C5H6O3,14,12,109.32,112.71,116.69,"C,H,O"
+Organic Molecule (QM9),Train,C5H6O4,15,20,110.17,112.2,121.41,"C,H,O"
+Organic Molecule (QM9),Train,C5H7N3,15,20,113.87,117.47,121.53,"C,H,N"
+Organic Molecule (QM9),Train,C5H7N3O,16,12,118.08,119.29,133.0,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H7NO,14,20,111.64,112.87,128.14,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H7NO2,15,20,113.78,115.72,133.21,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H7NO3,16,12,116.41,117.53,122.78,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H8,13,6,104.85,108.35,122.36,"C,H"
+Organic Molecule (QM9),Train,C5H8N2,15,12,113.23,115.55,120.19,"C,H,N"
+Organic Molecule (QM9),Train,C5H8N2O,16,12,117.29,118.19,120.27,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H8N2O2,17,12,119.39,121.67,125.05,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H8N4,17,12,118.92,122.69,127.92,"C,H,N"
+Organic Molecule (QM9),Train,C5H8O2,15,12,110.11,111.46,128.16,"C,H,O"
+Organic Molecule (QM9),Train,C5H8O3,16,12,112.19,113.66,121.5,"C,H,O"
+Organic Molecule (QM9),Train,C5H8O4,17,12,114.62,117.92,123.12,"C,H,O"
+Organic Molecule (QM9),Train,C5H9N,15,6,110.06,111.03,113.24,"C,H,N"
+Organic Molecule (QM9),Train,C5H9N3,17,12,119.09,121.94,125.34,"C,H,N"
+Organic Molecule (QM9),Train,C5H9NO,16,12,112.78,114.85,118.74,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H9NO2,17,12,117.78,120.16,121.25,"C,H,N,O"
+Organic Molecule (QM9),Train,C5H9NO3,18,12,120.03,122.55,130.29,"C,H,N,O"
+Organic Molecule (QM9),Train,C5HN3O,10,12,106.2,109.04,116.58,"C,H,N,O"
+Organic Molecule (QM9),Train,C6H10,16,20,110.34,113.15,133.42,"C,H"
+Organic Molecule (QM9),Train,C6H10N2,18,20,122.98,126.44,130.83,"C,H,N"
+Organic Molecule (QM9),Train,C6H10N2O,19,12,121.71,125.19,131.91,"C,H,N,O"
+Organic Molecule (QM9),Train,C6H10O,17,12,114.46,119.58,132.15,"C,H,O"
+Organic Molecule (QM9),Train,C6H10O2,18,12,116.31,122.18,133.84,"C,H,O"
+Organic Molecule (QM9),Train,C6H10O3,19,12,117.75,122.54,133.95,"C,H,O"
+Organic Molecule (QM9),Train,C6H11NO,19,20,117.68,122.97,125.05,"C,H,N,O"
+Organic Molecule (QM9),Train,C6H12,18,12,114.36,116.94,119.65,"C,H"
+Organic Molecule (QM9),Train,C6H12N2O,21,12,126.01,128.57,132.98,"C,H,N,O"
+Organic Molecule (QM9),Train,C6H12O3,21,12,121.26,123.73,129.93,"C,H,O"
+Organic Molecule (QM9),Train,C6H13N,20,12,121.23,123.22,126.71,"C,H,N"
+Organic Molecule (QM9),Train,C6H13N3,22,12,125.09,127.06,132.94,"C,H,N"
+Organic Molecule (QM9),Train,C6H13NO,21,12,121.77,127.55,133.67,"C,H,N,O"
+Organic Molecule (QM9),Train,C6H14,20,5,118.71,121.07,124.55,"C,H"
+Organic Molecule (QM9),Train,C6H14O,21,12,120.27,123.35,127.53,"C,H,O"
+Organic Molecule (QM9),Train,C6H14O2,22,12,122.4,125.74,130.29,"C,H,O"
+Organic Molecule (QM9),Train,C6H2O2,10,4,111.85,120.11,122.74,"C,H,O"
+Organic Molecule (QM9),Train,C6H3N3,12,12,111.05,114.38,117.46,"C,H,N"
+Organic Molecule (QM9),Train,C6H3NO2,12,12,108.36,111.75,123.9,"C,H,N,O"
+Organic Molecule (QM9),Train,C6H4N2,12,20,107.97,112.08,128.2,"C,H,N"
+Organic Molecule (QM9),Train,C6H4N2O,13,12,109.83,110.17,110.83,"C,H,N,O"
+Organic Molecule (QM9),Train,C6H4O,11,12,109.37,117.68,124.34,"C,H,O"
+Organic Molecule (QM9),Train,C6H4O2,12,12,108.05,120.78,127.78,"C,H,O"
+Organic Molecule (QM9),Train,C6H5N,12,8,110.9,113.28,121.3,"C,H,N"
+Organic Molecule (QM9),Train,C6H5N3,14,12,114.66,116.54,122.82,"C,H,N"
+Organic Molecule (QM9),Train,C6H5NO,13,20,109.38,115.6,130.81,"C,H,N,O"
+Organic Molecule (QM9),Train,C6H5NO2,14,12,117.22,121.34,135.26,"C,H,N,O"
+Organic Molecule (QM9),Train,C6H6,12,7,104.52,115.47,127.05,"C,H"
+Organic Molecule (QM9),Train,C6H6N2,14,12,115.02,117.76,119.95,"C,H,N"
+Organic Molecule (QM9),Train,C6H6O,13,12,108.44,116.9,132.04,"C,H,O"
+Organic Molecule (QM9),Train,C6H6O2,14,12,111.09,112.51,117.32,"C,H,O"
+Organic Molecule (QM9),Train,C6H7N,14,12,110.66,113.83,127.45,"C,H,N"
+Organic Molecule (QM9),Train,C6H7NO,15,12,114.79,115.88,122.35,"C,H,N,O"
+Organic Molecule (QM9),Train,C6H8,14,10,107.93,111.04,124.44,"C,H"
+Organic Molecule (QM9),Train,C6H8O,15,12,113.4,118.26,131.65,"C,H,O"
+Organic Molecule (QM9),Train,C6H8O2,16,12,120.38,122.74,125.21,"C,H,O"
+Organic Molecule (QM9),Train,C6H8O3,17,12,118.88,123.0,127.76,"C,H,O"
+Organic Molecule (QM9),Train,C6H9N,16,20,113.2,118.02,128.7,"C,H,N"
+Organic Molecule (QM9),Train,C6H9N3,18,12,120.3,122.98,127.36,"C,H,N"
+Organic Molecule (QM9),Train,C6H9NO,17,20,118.83,121.23,140.16,"C,H,N,O"
+Organic Molecule (QM9),Train,C6H9NO2,18,20,121.29,126.43,146.79,"C,H,N,O"
+Organic Molecule (QM9),Train,C7H10,17,12,115.21,119.98,131.15,"C,H"
+Organic Molecule (QM9),Train,C7H10N2,19,12,121.97,126.28,129.71,"C,H,N"
+Organic Molecule (QM9),Train,C7H10O,18,12,120.9,125.19,129.95,"C,H,O"
+Organic Molecule (QM9),Train,C7H11N,19,12,124.11,128.37,129.86,"C,H,N"
+Organic Molecule (QM9),Train,C7H11NO,20,12,125.67,130.75,148.66,"C,H,N,O"
+Organic Molecule (QM9),Train,C7H12,19,20,117.11,122.21,137.05,"C,H"
+Organic Molecule (QM9),Train,C7H12O2,21,12,125.97,129.43,135.6,"C,H,O"
+Organic Molecule (QM9),Train,C7H13NO,22,12,127.12,129.23,131.69,"C,H,N,O"
+Organic Molecule (QM9),Train,C7H14,21,12,120.49,122.69,125.02,"C,H"
+Organic Molecule (QM9),Train,C7H14O,22,12,122.99,125.29,130.03,"C,H,O"
+Organic Molecule (QM9),Train,C7H2O,10,2,122.35,123.94,125.52,"C,H,O"
+Organic Molecule (QM9),Train,C7H4,11,3,120.58,125.56,126.1,"C,H"
+Organic Molecule (QM9),Train,C7H4N2,13,20,116.71,119.83,131.23,"C,H,N"
+Organic Molecule (QM9),Train,C7H4O,12,3,122.48,128.51,130.5,"C,H,O"
+Organic Molecule (QM9),Train,C7H4O2,13,20,111.21,114.69,128.99,"C,H,O"
+Organic Molecule (QM9),Train,C7H6N2,15,12,119.11,122.85,123.57,"C,H,N"
+Organic Molecule (QM9),Train,C7H6O,14,12,112.01,119.2,129.88,"C,H,O"
+Organic Molecule (QM9),Train,C7H6O2,15,12,115.17,116.24,126.4,"C,H,O"
+Organic Molecule (QM9),Train,C7H8N2,17,20,119.28,121.04,128.16,"C,H,N"
+Organic Molecule (QM9),Train,C7H9N,17,20,118.28,121.53,125.53,"C,H,N"
+Organic Molecule (QM9),Train,C8H10,18,12,121.56,127.94,147.71,"C,H"
+Organic Molecule (QM9),Train,C8H10O,19,12,121.56,126.65,130.89,"C,H,O"
+Organic Molecule (QM9),Train,C8H11N,20,12,124.46,129.32,130.44,"C,H,N"
+Organic Molecule (QM9),Train,C8H12,20,20,120.64,126.27,138.57,"C,H"
+Organic Molecule (QM9),Train,C8H12O,21,12,125.89,131.34,137.24,"C,H,O"
+Organic Molecule (QM9),Train,C8H13N,22,12,128.67,132.56,137.35,"C,H,N"
+Organic Molecule (QM9),Train,C8H14,22,12,126.71,129.09,142.32,"C,H"
+Organic Molecule (QM9),Train,C8H2,10,1,123.24,123.24,123.24,"C,H"
+Organic Molecule (QM9),Train,C8H4O,13,12,120.12,125.06,136.55,"C,H,O"
+Organic Molecule (QM9),Train,C8H5N,14,12,122.31,126.72,139.28,"C,H,N"
+Organic Molecule (QM9),Train,C8H6,14,12,116.2,133.84,140.75,"C,H"
+Organic Molecule (QM9),Train,C8H6O,15,20,115.16,125.24,131.77,"C,H,O"
+Organic Molecule (QM9),Train,C8H7N,16,12,116.34,122.4,126.75,"C,H,N"
+Organic Molecule (QM9),Train,C8H8,16,12,119.95,124.9,134.04,"C,H"
+Organic Molecule (QM9),Train,C8H8O,17,12,119.96,120.45,128.48,"C,H,O"
+Organic Molecule (QM9),Train,C8H9N,18,20,118.96,123.05,129.31,"C,H,N"
+Organic Molecule (QM9),Train,C9H10,19,12,125.23,127.83,136.23,"C,H"
+Organic Molecule (QM9),Train,C9H12,21,12,128.48,132.48,134.68,"C,H"
+Organic Molecule (QM9),Train,C9H6,15,5,125.77,131.05,142.06,"C,H"
+Organic Molecule (QM9),Train,C9H8,17,12,120.9,129.1,134.59,"C,H"
+Organic Molecule (QM9),Train,CH2N6O,10,1,101.83,101.83,101.83,"C,H,N,O"
+Organic Molecule (QM9),Train,CH3N7,11,1,103.66,103.66,103.66,"C,H,N"
+Organic Molecule (QM9),Validation,C2H3N5O,11,12,103.07,104.26,108.25,"C,H,N,O"
+Organic Molecule (QM9),Validation,C2H3N7,12,6,106.71,107.73,109.91,"C,H,N"
+Organic Molecule (QM9),Validation,C3H3N3O3,12,12,105.7,108.49,109.5,"C,H,N,O"
+Organic Molecule (QM9),Validation,C3H4N2O3,12,12,106.88,108.68,112.1,"C,H,N,O"
+Organic Molecule (QM9),Validation,C3H5N3O,12,20,105.67,107.45,111.52,"C,H,N,O"
+Organic Molecule (QM9),Validation,C3H5N3O3,14,8,110.91,115.1,118.85,"C,H,N,O"
+Organic Molecule (QM9),Validation,C3H5N5,13,12,108.78,111.86,115.04,"C,H,N"
+Organic Molecule (QM9),Validation,C3H6N6,15,20,111.59,118.53,123.9,"C,H,N"
+Organic Molecule (QM9),Validation,C3H7NO2,13,13,105.69,109.0,114.02,"C,H,N,O"
+Organic Molecule (QM9),Validation,C3H8O2,13,3,104.55,107.49,108.18,"C,H,O"
+Organic Molecule (QM9),Validation,C4H10N2O2,18,12,115.93,121.26,139.79,"C,H,N,O"
+Organic Molecule (QM9),Validation,C4H10O3,17,7,113.79,115.49,118.55,"C,H,O"
+Organic Molecule (QM9),Validation,C4H4N4,12,12,107.27,109.75,110.92,"C,H,N"
+Organic Molecule (QM9),Validation,C4H4O4,12,12,104.65,108.16,111.69,"C,H,O"
+Organic Molecule (QM9),Validation,C4H6N4,14,12,111.3,113.47,116.14,"C,H,N"
+Organic Molecule (QM9),Validation,C4H7NO3,15,12,111.91,115.14,119.44,"C,H,N,O"
+Organic Molecule (QM9),Validation,C4H8N2O2,16,12,117.14,119.34,122.56,"C,H,N,O"
+Organic Molecule (QM9),Validation,C4H9N,14,2,108.51,109.12,109.74,"C,H,N"
+Organic Molecule (QM9),Validation,C4HNO4,10,3,102.37,103.09,104.6,"C,H,N,O"
+Organic Molecule (QM9),Validation,C5H10O4,19,12,115.36,120.0,125.99,"C,H,O"
+Organic Molecule (QM9),Validation,C5H11N3,19,9,119.39,121.42,127.64,"C,H,N"
+Organic Molecule (QM9),Validation,C5H12N2O,20,12,123.41,127.75,136.55,"C,H,N,O"
+Organic Molecule (QM9),Validation,C5H2N2O,10,2,110.25,112.48,114.71,"C,H,N,O"
+Organic Molecule (QM9),Validation,C5H4O4,13,20,107.44,110.03,114.36,"C,H,O"
+Organic Molecule (QM9),Validation,C5H6N2O2,15,12,115.57,117.47,132.09,"C,H,N,O"
+Organic Molecule (QM9),Validation,C5H9N3O,18,12,119.71,123.62,128.91,"C,H,N,O"
+Organic Molecule (QM9),Validation,C6H11N3,20,20,126.65,129.38,133.32,"C,H,N"
+Organic Molecule (QM9),Validation,C6H2N2O,11,12,108.87,113.1,115.58,"C,H,N,O"
+Organic Molecule (QM9),Validation,C6H3N,10,4,114.62,119.11,119.88,"C,H,N"
+Organic Molecule (QM9),Validation,C6H4O3,13,12,109.67,110.78,114.46,"C,H,O"
+Organic Molecule (QM9),Validation,C6H6N2O,15,12,117.36,121.75,133.9,"C,H,N,O"
+Organic Molecule (QM9),Validation,C6H6O3,15,12,114.05,116.83,122.9,"C,H,O"
+Organic Molecule (QM9),Validation,C6H7N3,16,12,117.05,120.0,124.14,"C,H,N"
+Organic Molecule (QM9),Validation,C6H7NO2,16,12,118.69,123.65,137.71,"C,H,N,O"
+Organic Molecule (QM9),Validation,C6HN3,10,1,113.85,113.85,113.85,"C,H,N"
+Organic Molecule (QM9),Validation,C7H10O2,19,20,122.76,127.98,132.35,"C,H,O"
+Organic Molecule (QM9),Validation,C7H12N2,21,12,125.29,130.06,136.27,"C,H,N"
+Organic Molecule (QM9),Validation,C7H5N,13,12,110.75,120.13,132.32,"C,H,N"
+Organic Molecule (QM9),Validation,C7H7N,15,12,118.67,120.76,130.19,"C,H,N"
+Organic Molecule (QM9),Validation,C8H3N,12,6,126.18,132.36,134.79,"C,H,N"
+Organic Molecule (QM9),Test,C2H3N3O2,10,12,101.09,102.25,103.6,"C,H,N,O"
+Organic Molecule (QM9),Test,C2H3N5O2,12,12,106.52,109.38,112.24,"C,H,N,O"
+Organic Molecule (QM9),Test,C2H4N4O,11,12,104.0,104.73,107.02,"C,H,N,O"
+Organic Molecule (QM9),Test,C2H4N6O,13,11,108.94,111.2,116.95,"C,H,N,O"
+Organic Molecule (QM9),Test,C2H5N3O2,12,1,109.48,109.48,109.48,"C,H,N,O"
+Organic Molecule (QM9),Test,C2H6N2O,11,1,103.94,103.94,103.94,"C,H,N,O"
+Organic Molecule (QM9),Test,C3H3N3O,10,12,100.25,101.31,103.21,"C,H,N,O"
+Organic Molecule (QM9),Test,C3H3NO4,11,3,106.04,106.8,106.94,"C,H,N,O"
+Organic Molecule (QM9),Test,C3H5NO3,12,8,106.14,109.28,111.67,"C,H,N,O"
+Organic Molecule (QM9),Test,C3H6O3,12,5,102.17,104.74,108.92,"C,H,O"
+Organic Molecule (QM9),Test,C3H7NO,12,8,103.81,105.92,111.68,"C,H,N,O"
+Organic Molecule (QM9),Test,C3HNO5,10,3,102.54,102.54,105.59,"C,H,N,O"
+Organic Molecule (QM9),Test,C4H2N2O3,11,12,105.26,106.44,106.92,"C,H,N,O"
+Organic Molecule (QM9),Test,C4H2N4,10,7,103.12,103.76,106.84,"C,H,N"
+Organic Molecule (QM9),Test,C4H2O4,10,3,101.28,102.86,103.66,"C,H,O"
+Organic Molecule (QM9),Test,C4H3N3O2,12,12,107.69,109.74,110.94,"C,H,N,O"
+Organic Molecule (QM9),Test,C4H3N5,12,20,106.3,107.23,112.25,"C,H,N"
+Organic Molecule (QM9),Test,C4H4O2,10,9,99.56,105.94,115.77,"C,H,O"
+Organic Molecule (QM9),Test,C4H4O3,11,12,102.47,103.36,106.87,"C,H,O"
+Organic Molecule (QM9),Test,C4H4O5,13,3,107.73,108.97,111.95,"C,H,O"
+Organic Molecule (QM9),Test,C4H5N3O,13,20,108.3,110.18,114.35,"C,H,N,O"
+Organic Molecule (QM9),Test,C4H5N5,14,12,113.31,115.81,118.09,"C,H,N"
+Organic Molecule (QM9),Test,C4H7N3O,15,20,115.05,117.21,120.95,"C,H,N,O"
+Organic Molecule (QM9),Test,C4H9N3O,17,12,120.88,123.68,126.42,"C,H,N,O"
+Organic Molecule (QM9),Test,C4H9N3O2,18,12,117.03,121.08,125.76,"C,H,N,O"
+Organic Molecule (QM9),Test,C4H9NO2,16,20,110.95,116.49,122.82,"C,H,N,O"
+Organic Molecule (QM9),Test,C5H10,15,5,108.35,109.86,111.31,"C,H"
+Organic Molecule (QM9),Test,C5H10N4,19,20,120.43,126.4,134.13,"C,H,N"
+Organic Molecule (QM9),Test,C5H10O2,17,12,113.08,115.22,122.44,"C,H,O"
+Organic Molecule (QM9),Test,C5H11N,17,6,114.95,115.62,117.87,"C,H,N"
+Organic Molecule (QM9),Test,C5H12N2O2,21,20,121.24,125.26,135.74,"C,H,N,O"
+Organic Molecule (QM9),Test,C5H12O,18,12,114.85,117.43,122.89,"C,H,O"
+Organic Molecule (QM9),Test,C5H3NO2,11,12,104.81,110.23,111.12,"C,H,N,O"
+Organic Molecule (QM9),Test,C5H3NO3,12,12,107.89,108.99,109.52,"C,H,N,O"
+Organic Molecule (QM9),Test,C5H4N2,11,13,105.09,109.01,112.92,"C,H,N"
+Organic Molecule (QM9),Test,C5H4O,10,2,111.59,113.79,115.98,"C,H,O"
+Organic Molecule (QM9),Test,C5H6,11,1,106.52,106.52,106.52,"C,H"
+Organic Molecule (QM9),Test,C5H7N,13,12,107.25,109.37,122.36,"C,H,N"
+Organic Molecule (QM9),Test,C5H8O,14,20,107.5,109.56,123.65,"C,H,O"
+Organic Molecule (QM9),Test,C6H11N,18,12,115.79,117.4,119.93,"C,H,N"
+Organic Molecule (QM9),Test,C6H11NO2,20,12,123.64,125.61,130.43,"C,H,N,O"
+Organic Molecule (QM9),Test,C6H12N2,20,12,120.36,123.83,126.47,"C,H,N"
+Organic Molecule (QM9),Test,C6H12O,19,12,117.25,119.18,123.82,"C,H,O"
+Organic Molecule (QM9),Test,C6H12O2,20,12,119.1,122.21,126.48,"C,H,O"
+Organic Molecule (QM9),Test,C6H13NO2,22,12,125.78,129.65,138.2,"C,H,N,O"
+Organic Molecule (QM9),Test,C6H3NO,11,4,116.61,121.71,124.28,"C,H,N,O"
+Organic Molecule (QM9),Test,C6H8N2,16,12,115.77,119.44,123.54,"C,H,N"
+Organic Molecule (QM9),Test,C6H8N2O,17,12,119.05,122.48,127.5,"C,H,N,O"
+Organic Molecule (QM9),Test,C7H12O,20,12,122.52,131.92,138.15,"C,H,O"
+Organic Molecule (QM9),Test,C7H13N,21,12,122.04,123.8,127.2,"C,H,N"
+Organic Molecule (QM9),Test,C7H2N2,11,3,120.21,126.24,127.69,"C,H,N"
+Organic Molecule (QM9),Test,C7H3NO,12,12,114.56,117.74,128.77,"C,H,N,O"
+Organic Molecule (QM9),Test,C7H5NO,14,12,112.28,112.83,113.22,"C,H,N,O"
+Organic Molecule (QM9),Test,C7H6,13,3,116.35,117.09,123.48,"C,H"
+Organic Molecule (QM9),Test,C7H7NO,16,20,119.25,128.89,143.71,"C,H,N,O"
+Organic Molecule (QM9),Test,C7H8,15,12,114.81,124.58,140.09,"C,H"
+Organic Molecule (QM9),Test,C7H8O,16,12,116.5,118.5,134.5,"C,H,O"
+Organic Molecule (QM9),Test,C7H8O2,17,12,118.27,120.95,127.62,"C,H,O"
+Organic Molecule (QM9),Test,C7H9NO,18,12,121.89,126.59,143.12,"C,H,N,O"
+Organic Molecule (QM9),Test,C9H4,13,5,132.31,138.3,141.18,"C,H"

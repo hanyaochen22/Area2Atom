@@ -1,0 +1,16 @@
+name: area2atom
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy>=1.24
+  - scipy>=1.11
+  - rdkit>=2024.03
+  - pip
+  - pip:
+      - torch>=2.1
+      - e3nn>=0.5.1
+      - ase>=3.22
+      - pytest>=7.4
+      - -e .

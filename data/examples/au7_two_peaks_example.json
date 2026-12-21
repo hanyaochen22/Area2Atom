@@ -1,0 +1,23 @@
+{
+  "description": "Two calibrated experimental mobility peaks for Au7+ (Fig. 4a).",
+  "targets": [
+    {
+      "split": "experimental_example",
+      "target": "Au7_PeakA_compact",
+      "composition": "Au7+",
+      "symbols": ["Au", "Au", "Au", "Au", "Au", "Au", "Au"],
+      "atom_types": [79, 79, 79, 79, 79, 79, 79],
+      "area_dma_exp_A2": 83.08,
+      "area_obs_A2": 103.9
+    },
+    {
+      "split": "experimental_example",
+      "target": "Au7_PeakB_planar",
+      "composition": "Au7+",
+      "symbols": ["Au", "Au", "Au", "Au", "Au", "Au", "Au"],
+      "atom_types": [79, 79, 79, 79, 79, 79, 79],
+      "area_dma_exp_A2": 89.31,
+      "area_obs_A2": 107.0
+    }
+  ]
+}

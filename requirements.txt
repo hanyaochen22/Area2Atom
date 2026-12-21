@@ -1,0 +1,9 @@
+numpy>=1.24
+scipy>=1.11
+torch>=2.1
+e3nn>=0.5.1
+# Optional: organic molecule bond inference and valence checks (QM9)
+# rdkit>=2023.09
+# Optional: GPU force-field relaxation for cluster screening (MACE-MPA-0)
+# ase>=3.22
+# mace-torch>=0.3.6

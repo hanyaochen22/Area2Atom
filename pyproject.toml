@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "area2atom"
+version = "1.0.0"
+description = "E(3)-equivariant 3D atomic structure generation from a chemical formula and a collision area"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Yaochen Han"},
+    {name = "Jinming Mu"},
+    {name = "Lixin He"},
+    {name = "Qiuying Du"},
+    {name = "Jicheng Feng", email = "fengjch@shanghaitech.edu.cn"},
+]
+keywords = [
+    "ion mobility mass spectrometry",
+    "collision cross-section",
+    "equivariant flow matching",
+    "atomic clusters",
+    "3D structure generation",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "torch>=2.1",
+    "e3nn>=0.5.1",
+]
+
+[project.optional-dependencies]
+chemistry = ["rdkit>=2023.09"]
+screening = ["ase>=3.22", "mace-torch>=0.3.6"]
+dev = ["pytest>=7.4"]
+
+[project.urls]
+Homepage = "https://github.com/hanyaochen22/Area2Atom"
+Repository = "https://github.com/hanyaochen22/Area2Atom"
+
+[tool.setuptools.packages.find]
+include = ["area2atom*"]

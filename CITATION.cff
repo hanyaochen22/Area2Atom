@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use Area2Atom in your research, please cite the accompanying manuscript."
+title: "Area2Atom: Atomic structures from a formula and an area"
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/hanyaochen22/Area2Atom"
+authors:
+  - family-names: "Han"
+    given-names: "Yaochen"
+    affiliation: "School of Physical Science and Technology, ShanghaiTech University, Shanghai, China"
+  - family-names: "Mu"
+    given-names: "Jinming"
+    affiliation: "University of Science and Technology of China, Hefei, China"
+  - family-names: "He"
+    given-names: "Lixin"
+    affiliation: "University of Science and Technology of China, Hefei, China"
+  - family-names: "Du"
+    given-names: "Qiuying"
+    affiliation: "Inner Mongolia Normal University, Hohhot, China"
+  - family-names: "Feng"
+    given-names: "Jicheng"
+    affiliation: "School of Physical Science and Technology, ShanghaiTech University, Shanghai, China"
+    email: "fengjch@shanghaitech.edu.cn"
+keywords:
+  - ion mobility mass spectrometry
+  - collision cross-section
+  - E(3)-equivariant flow matching
+  - atomic clusters
+  - molecular structure generation
