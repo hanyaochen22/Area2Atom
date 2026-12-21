@@ -14,14 +14,17 @@ Lightweight metadata and split manifests required to inspect formula partitions,
 
 ---
 
-## 2. Full Zenodo Deposit (DOI: *to be added upon upload*)
+## 2. Full Zenodo Deposit ([doi:10.5281/zenodo.25468979](https://doi.org/10.5281/zenodo.25468979))
 
-All pretrained checkpoints, full 3D coordinate archives, ORCA DFT verification structures, and figure source data are deposited in the accompanying Zenodo record:
+All pretrained checkpoints, full 3D coordinate archives, ORCA DFT verification structures, and figure source data are publicly deposited on Zenodo at **[https://doi.org/10.5281/zenodo.25468979](https://doi.org/10.5281/zenodo.25468979)** (concept DOI for all versions: [https://doi.org/10.5281/zenodo.25468978](https://doi.org/10.5281/zenodo.25468978); CC-BY-4.0):
 
 | Archive / File | Size | SHA-256 | Contents |
 |---|---:|---|---|
 | `01_Supplementary_Data_1_Split_Manifest.csv` | 0.05 MB | `4196209233f6cf71c42015d21d26f967f2fe54985f046ba3e7a5b89fc8acec4f` | Complete 723-formula split manifest (Data 1) |
-| `02_Model_Checkpoints.tar.gz` | 119.81 MB | `f41aa340c73944013f88ddc25401d89d2b1194c67b8a3cdf7397ab698df5be5c` | Flagship 800-epoch EMA checkpoints (`area2atom_clusters.pt`, `area2atom_qm9.pt`), dedicated composition-only controls (`area2atom_clusters_componly.pt`, `area2atom_qm9_componly.pt`), configs, and 3-seed cluster area predictor (`surrogate_cluster_3seed/`) |
+| `02a_Checkpoint_Area2Atom_Clusters.tar.gz` | 29.73 MB | `aac6a4438fd063273423737b9c4000cb1ca7d30f76f4c7d6a4a51046c08377f9` | Flagship 800-epoch EMA inorganic-cluster model (`checkpoints/area2atom_clusters.pt`) and config |
+| `02b_Checkpoint_Area2Atom_QM9.tar.gz` | 29.75 MB | `1d6dbbd1c9913562d1b3c39da3c885fae9cce6c9c3c3c6df84efed079d2d9d8e` | Flagship 800-epoch EMA organic-molecule model (`checkpoints/area2atom_qm9.pt`) and config |
+| `02c_Checkpoint_Clusters_CompOnly.tar.gz` | 29.73 MB | `b51b490bd4b5c855f7e2421b86c216eb62eb1a54c1aa4ef3111851d007ccfaee` | Dedicated 800-epoch composition-only cluster control (`checkpoints/area2atom_clusters_componly.pt`) and config (Table S4) |
+| `02d_Checkpoint_QM9_CompOnly_and_Surrogate.tar.gz` | 30.62 MB | `236552993b697fc6a97bf1aab46cb615964db02697fda507eecf0af8241c2c06` | Dedicated 800-epoch composition-only QM9 control (`checkpoints/area2atom_qm9_componly.pt`), config, and 3-seed cluster area predictor (`checkpoints/surrogate_cluster_3seed/`, Fig. 5b and Table S4) |
 | `03_Curated_Datasets_Clusters_and_QM9.tar.gz` | 4.23 MB | `649882dadcd519f0cb566ee890e09a59b992b09dc46c3d4ba54b99f4deaf2bf4` | All 4,190 curated cluster coordinates (`JSONL` + `clusters_train_split.pt`) and 4,095 QM9 benchmark structures (`JSONL` + `qm9_train_split.pt` + SHA-256 split) with IMoS v1.12 collision areas |
 | `04_Experimental_Nitrogen_Collision_Areas.tar.gz` | 0.01 MB | `bf6a32f5bb47d4a9389481f9f7d2663339975a75915080af3e7097938410b3dd` | In-house nitrogen DMA-MS tables (JSON + CSV), linear calibration fits, LOCO CV, 10,000-draw resampling, and 9-peak results |
 | `05_DFT_Assessment_and_Sweep_Structures.tar.gz` | 0.21 MB | `416d5cfbcc1b0dba3605f190c003865e7ec3aa2d5fbde4316b506918221d1b61` | ORCA 6.1.1 structures (117 `.xyz` files + JSON coordinates/energies) for the 30 cluster targets, 9 experimental peaks, 30 QM9 targets, and 33 fixed-composition sweeps (Fig. 6), plus full 240/240 exact IMoS blind-search verification ledger (Table S6) |

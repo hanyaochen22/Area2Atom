@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "area2atom"
-version = "1.0.0"
+version = "1.0.1"
 description = "E(3)-equivariant 3D atomic structure generation from a chemical formula and a collision area"
 readme = "README.md"
 license = {text = "MIT"}

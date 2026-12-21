@@ -57,7 +57,7 @@ python -m unittest discover -s tests -v
 
 ## One-Minute Quickstart
 
-Download `02_Model_Checkpoints.tar.gz` from the accompanying Zenodo archive (see [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md)) and extract `checkpoints/area2atom_clusters.pt` into `checkpoints/`.
+Download `02a_Checkpoint_Area2Atom_Clusters.tar.gz` from the accompanying Zenodo archive ([doi:10.5281/zenodo.25468979](https://doi.org/10.5281/zenodo.25468979); see [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md)) and extract `checkpoints/area2atom_clusters.pt` into `checkpoints/`.
 
 ### 1. Run the 1-minute $\text{Au}_7^+$ demo
 
@@ -160,7 +160,7 @@ Area2Atom/
 
 ## Pretrained Checkpoints, Datasets & Source Data
 
-Pretrained checkpoints, all 4,190 curated inorganic cluster coordinates, the 4,095-molecule QM9 benchmark, experimental nitrogen collision areas, ORCA DFT assessment structures, the 240/240 exact IMoS blind-search verification ledger, and source data for Figs. 1–6 and S1–S12 are archived on Zenodo (see [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md)).
+Pretrained checkpoints, all 4,190 curated inorganic cluster coordinates, the 4,095-molecule QM9 benchmark, experimental nitrogen collision areas, ORCA DFT assessment structures, the 240/240 exact IMoS blind-search verification ledger, and source data for Figs. 1–6 and S1–S12 are publicly archived on Zenodo at [https://doi.org/10.5281/zenodo.25468979](https://doi.org/10.5281/zenodo.25468979) (all-versions concept DOI: [https://doi.org/10.5281/zenodo.25468978](https://doi.org/10.5281/zenodo.25468978); see [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md)).
 
 ---
 

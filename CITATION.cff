@@ -1,10 +1,14 @@
 cff-version: 1.2.0
 message: "If you use Area2Atom in your research, please cite the accompanying manuscript."
 title: "Area2Atom: Atomic structures from a formula and an area"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-21
 license: MIT
 repository-code: "https://github.com/hanyaochen22/Area2Atom"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25468979"
+    description: "Pretrained checkpoints, curated datasets, DFT structures, and source data (Zenodo)"
 authors:
   - family-names: "Han"
     given-names: "Yaochen"
