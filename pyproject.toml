@@ -11,8 +11,8 @@ license = {text = "MIT"}
 requires-python = ">=3.10"
 authors = [
     {name = "Yaochen Han"},
-    {name = "Jinming Mu"},
-    {name = "Lixin He"},
+    {name = "Jinming Mu", email = "mujinming@mail.ustc.edu.cn"},
+    {name = "Lixin He", email = "helx@ustc.edu.cn"},
     {name = "Qiuying Du"},
     {name = "Jicheng Feng", email = "fengjch@shanghaitech.edu.cn"},
 ]
